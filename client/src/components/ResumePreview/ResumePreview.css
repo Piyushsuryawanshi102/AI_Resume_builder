@@ -1,0 +1,555 @@
+.resume-preview-outer {
+  width: 100%;
+}
+
+.resume-preview-page {
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1a1a2e;
+  font-size: 9pt;
+  line-height: 1.45;
+}
+
+/* =============================================
+   MODERN TEMPLATE
+   ============================================= */
+.tpl-modern {
+  display: flex;
+  height: 100%;
+}
+
+.tpl-modern-sidebar {
+  width: 35%;
+  background: linear-gradient(180deg, #1e1b4b 0%, #312e81 100%);
+  color: #e0e7ff;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.tpl-modern-name {
+  font-size: 16pt;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.tpl-modern-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tpl-modern-contact-item {
+  font-size: 7.5pt;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  word-break: break-all;
+  color: #c7d2fe;
+}
+
+.tpl-modern-contact-icon {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  margin-top: 1px;
+}
+
+.tpl-modern-section-title {
+  font-size: 8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #a5b4fc;
+  border-bottom: 1px solid rgba(165, 180, 252, 0.3);
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+.tpl-modern-skill-category {
+  margin-bottom: 8px;
+}
+
+.tpl-modern-skill-cat-name {
+  font-size: 7.5pt;
+  font-weight: 600;
+  color: #e0e7ff;
+  margin-bottom: 4px;
+}
+
+.tpl-modern-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tpl-modern-skill-tag {
+  font-size: 6.5pt;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 8px;
+  border-radius: 10px;
+  color: #c7d2fe;
+}
+
+.tpl-modern-cert {
+  margin-bottom: 6px;
+}
+
+.tpl-modern-cert-name {
+  font-size: 7.5pt;
+  font-weight: 600;
+  color: #e0e7ff;
+}
+
+.tpl-modern-cert-detail {
+  font-size: 6.5pt;
+  color: #a5b4fc;
+}
+
+.tpl-modern-main {
+  flex: 1;
+  padding: 28px 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tpl-modern-summary {
+  font-size: 8pt;
+  color: #4a4a6a;
+  line-height: 1.55;
+  border-left: 3px solid #6366f1;
+  padding-left: 10px;
+}
+
+.tpl-modern-main-section-title {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #1e1b4b;
+  border-bottom: 2px solid #6366f1;
+  padding-bottom: 3px;
+  margin-bottom: 8px;
+}
+
+.tpl-modern-exp-item,
+.tpl-modern-edu-item,
+.tpl-modern-proj-item {
+  margin-bottom: 10px;
+}
+
+.tpl-modern-exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 2px;
+}
+
+.tpl-modern-exp-title {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-modern-exp-date {
+  font-size: 7pt;
+  color: #6366f1;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tpl-modern-exp-company {
+  font-size: 8pt;
+  color: #6366f1;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.tpl-modern-bullets {
+  padding-left: 14px;
+}
+
+.tpl-modern-bullets li {
+  font-size: 7.5pt;
+  color: #4a4a6a;
+  margin-bottom: 2px;
+  line-height: 1.45;
+  list-style-type: disc;
+}
+
+.tpl-modern-edu-degree {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.tpl-modern-edu-school {
+  font-size: 7.5pt;
+  color: #6366f1;
+}
+
+.tpl-modern-edu-detail {
+  font-size: 7pt;
+  color: #6b7280;
+}
+
+.tpl-modern-proj-name {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.tpl-modern-proj-desc {
+  font-size: 7.5pt;
+  color: #4a4a6a;
+  margin: 2px 0;
+}
+
+.tpl-modern-proj-tech {
+  font-size: 6.5pt;
+  color: #6366f1;
+  font-style: italic;
+}
+
+/* =============================================
+   CLASSIC TEMPLATE
+   ============================================= */
+.tpl-classic {
+  padding: 32px 28px;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.tpl-classic-header {
+  text-align: center;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #1a1a2e;
+}
+
+.tpl-classic-name {
+  font-size: 20pt;
+  font-weight: 700;
+  color: #1a1a2e;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.tpl-classic-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 7.5pt;
+  color: #4a4a6a;
+}
+
+.tpl-classic-contact-sep {
+  color: #d1d5db;
+}
+
+.tpl-classic-summary {
+  font-size: 8pt;
+  color: #4a4a6a;
+  line-height: 1.6;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 14px;
+}
+
+.tpl-classic-section {
+  margin-bottom: 12px;
+}
+
+.tpl-classic-section-title {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid #9ca3af;
+  padding-bottom: 3px;
+  margin-bottom: 8px;
+}
+
+.tpl-classic-exp-item,
+.tpl-classic-edu-item,
+.tpl-classic-proj-item {
+  margin-bottom: 10px;
+}
+
+.tpl-classic-exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.tpl-classic-exp-title {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-classic-exp-date {
+  font-size: 7.5pt;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.tpl-classic-exp-company {
+  font-size: 8pt;
+  color: #4a4a6a;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.tpl-classic-bullets {
+  padding-left: 16px;
+}
+
+.tpl-classic-bullets li {
+  font-size: 7.5pt;
+  color: #374151;
+  margin-bottom: 2px;
+  line-height: 1.5;
+  list-style-type: disc;
+}
+
+.tpl-classic-edu-degree {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-classic-edu-school {
+  font-size: 8pt;
+  color: #4a4a6a;
+  font-style: italic;
+}
+
+.tpl-classic-edu-detail {
+  font-size: 7pt;
+  color: #6b7280;
+}
+
+.tpl-classic-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.tpl-classic-skill-group {
+  font-size: 7.5pt;
+}
+
+.tpl-classic-skill-cat {
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-classic-skill-items {
+  color: #4a4a6a;
+}
+
+.tpl-classic-proj-name {
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-classic-proj-desc {
+  font-size: 7.5pt;
+  color: #4a4a6a;
+}
+
+.tpl-classic-proj-tech {
+  font-size: 7pt;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.tpl-classic-cert {
+  font-size: 7.5pt;
+  margin-bottom: 3px;
+}
+
+.tpl-classic-cert-name {
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.tpl-classic-cert-detail {
+  color: #6b7280;
+}
+
+/* =============================================
+   MINIMAL TEMPLATE
+   ============================================= */
+.tpl-minimal {
+  padding: 36px 32px;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.tpl-minimal-header {
+  margin-bottom: 18px;
+}
+
+.tpl-minimal-name {
+  font-size: 22pt;
+  font-weight: 300;
+  color: #111827;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.tpl-minimal-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 7.5pt;
+  color: #6b7280;
+}
+
+.tpl-minimal-summary {
+  font-size: 8pt;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tpl-minimal-section {
+  margin-bottom: 14px;
+}
+
+.tpl-minimal-section-title {
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #9ca3af;
+  margin-bottom: 8px;
+}
+
+.tpl-minimal-exp-item,
+.tpl-minimal-edu-item,
+.tpl-minimal-proj-item {
+  margin-bottom: 10px;
+}
+
+.tpl-minimal-exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.tpl-minimal-exp-title {
+  font-size: 9pt;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tpl-minimal-exp-date {
+  font-size: 7pt;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.tpl-minimal-exp-company {
+  font-size: 8pt;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.tpl-minimal-bullets {
+  padding-left: 14px;
+}
+
+.tpl-minimal-bullets li {
+  font-size: 7.5pt;
+  color: #4b5563;
+  margin-bottom: 2px;
+  line-height: 1.5;
+  list-style-type: '–  ';
+}
+
+.tpl-minimal-edu-degree {
+  font-size: 9pt;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tpl-minimal-edu-school {
+  font-size: 7.5pt;
+  color: #6b7280;
+}
+
+.tpl-minimal-edu-detail {
+  font-size: 7pt;
+  color: #9ca3af;
+}
+
+.tpl-minimal-skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.tpl-minimal-skill-group {
+  font-size: 7.5pt;
+  margin-bottom: 4px;
+}
+
+.tpl-minimal-skill-cat {
+  font-weight: 600;
+  color: #374151;
+}
+
+.tpl-minimal-skill-items {
+  color: #6b7280;
+}
+
+.tpl-minimal-proj-name {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tpl-minimal-proj-desc {
+  font-size: 7.5pt;
+  color: #6b7280;
+}
+
+.tpl-minimal-proj-tech {
+  font-size: 7pt;
+  color: #9ca3af;
+}
+
+.tpl-minimal-cert {
+  font-size: 7.5pt;
+  margin-bottom: 3px;
+}
+
+.tpl-minimal-cert-name {
+  font-weight: 600;
+  color: #374151;
+}
+
+.tpl-minimal-cert-detail {
+  color: #9ca3af;
+}
