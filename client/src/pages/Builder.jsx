@@ -12,8 +12,7 @@ const emptyResume = {
   experience: [],
   education: [],
   skills: [],
-  projects: [],
-  certifications: []
+  projects: []
 };
 
 const Builder = () => {
@@ -183,8 +182,7 @@ const Builder = () => {
     { id: 'experience', label: 'Experience', icon: '💼' },
     { id: 'education', label: 'Education', icon: '🎓' },
     { id: 'skills', label: 'Skills', icon: '⚡' },
-    { id: 'projects', label: 'Projects', icon: '🚀' },
-    { id: 'certifications', label: 'Certifications', icon: '🏆' },
+    { id: 'projects', label: 'Projects', icon: '🚀' }
   ];
 
   if (loading) {
@@ -463,30 +461,7 @@ const Builder = () => {
               </div>
             )}
 
-            {/* CERTIFICATIONS */}
-            {activeSection === 'certifications' && (
-              <div className="form-section animate-fade-in" id="form-certifications">
-                <div className="form-section-header">
-                  <h2 className="form-section-title">Certifications</h2>
-                  <button className="add-btn" onClick={() => addItem('certifications', { name: '', issuer: '', date: '' })} id="add-certification">
-                    + Add Certification
-                  </button>
-                </div>
-                {resume.certifications.map((cert, i) => (
-                  <div key={i} className="form-card">
-                    <div className="form-card-header">
-                      <span className="form-card-num">#{i + 1}</span>
-                      <button className="remove-btn" onClick={() => removeItem('certifications', i)}>✕ Remove</button>
-                    </div>
-                    <div className="form-grid form-grid-3">
-                      <div className="form-group"><label className="form-label">Certification Name</label><input className="form-input" value={cert.name} onChange={e => updateItem('certifications', i, { name: e.target.value })} placeholder="AWS Solutions Architect" /></div>
-                      <div className="form-group"><label className="form-label">Issuer</label><input className="form-input" value={cert.issuer} onChange={e => updateItem('certifications', i, { issuer: e.target.value })} placeholder="Amazon Web Services" /></div>
-                      <div className="form-group"><label className="form-label">Date</label><input className="form-input" value={cert.date} onChange={e => updateItem('certifications', i, { date: e.target.value })} placeholder="Mar 2024" /></div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
+
           </div>
         </div>
 

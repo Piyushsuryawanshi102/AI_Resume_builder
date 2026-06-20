@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { useTheme } from '../context/ThemeContext';
 import './Navbar.css';
 
 const Navbar = () => {
   const { isAuthenticated, user, logout } = useAuth();
+  const { theme, cycleTheme, THEME_META } = useTheme();
   const navigate = useNavigate();
   const location = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -16,6 +18,7 @@ const Navbar = () => {
   };
 
   const isActive = (path) => location.pathname === path;
+  const meta = THEME_META[theme];
 
   return (
     <nav className="navbar" id="main-navbar">
@@ -28,16 +31,13 @@ const Navbar = () => {
               <path d="M2 12L12 17L22 12" stroke="url(#grad3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
               <defs>
                 <linearGradient id="grad1" x1="2" y1="2" x2="22" y2="12">
-                  <stop stopColor="#6366f1"/>
-                  <stop offset="1" stopColor="#a855f7"/>
+                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
                 </linearGradient>
                 <linearGradient id="grad2" x1="2" y1="17" x2="22" y2="22">
-                  <stop stopColor="#6366f1"/>
-                  <stop offset="1" stopColor="#a855f7"/>
+                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
                 </linearGradient>
                 <linearGradient id="grad3" x1="2" y1="12" x2="22" y2="17">
-                  <stop stopColor="#6366f1"/>
-                  <stop offset="1" stopColor="#a855f7"/>
+                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
                 </linearGradient>
               </defs>
             </svg>
@@ -58,6 +58,41 @@ const Navbar = () => {
               >
                 Dashboard
               </Link>
+              <Link
+                to="/builder"
+                className={`navbar-link ${location.pathname.startsWith('/builder') ? 'active' : ''}`}
+                id="nav-builder"
+                onClick={() => setMobileOpen(false)}
+              >
+                Builder
+              </Link>
+              <Link
+                to="/jobs"
+                className={`navbar-link ${isActive('/jobs') ? 'active' : ''}`}
+                id="nav-jobs"
+                onClick={() => setMobileOpen(false)}
+              >
+                Jobs
+              </Link>
+              <Link
+                to="/ats-check"
+                className={`navbar-link ${isActive('/ats-check') ? 'active' : ''}`}
+                id="nav-ats-check"
+                onClick={() => setMobileOpen(false)}
+              >
+                ATS Check
+              </Link>
+
+              {/* Theme toggle */}
+              <button
+                className="navbar-theme-btn"
+                onClick={cycleTheme}
+                title={`Theme: ${meta.label} — click to switch`}
+                id="nav-theme-toggle"
+              >
+                <span className="navbar-theme-icon">{meta.icon}</span>
+              </button>
+
               <div className="navbar-user">
                 <div className="navbar-avatar">
                   {user?.name?.charAt(0)?.toUpperCase() || 'U'}
@@ -70,6 +105,16 @@ const Navbar = () => {
             </>
           ) : (
             <>
+              {/* Theme toggle for guests too */}
+              <button
+                className="navbar-theme-btn"
+                onClick={cycleTheme}
+                title={`Theme: ${meta.label} — click to switch`}
+                id="nav-theme-toggle-guest"
+              >
+                <span className="navbar-theme-icon">{meta.icon}</span>
+              </button>
+
               <Link
                 to="/login"
                 className="navbar-btn navbar-btn-ghost"

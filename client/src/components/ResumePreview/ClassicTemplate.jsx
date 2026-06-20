@@ -98,18 +98,7 @@ const ClassicTemplate = ({ resume }) => {
         </div>
       )}
 
-      {/* Certifications */}
-      {certifications.length > 0 && (
-        <div className="tpl-classic-section">
-          <div className="tpl-classic-section-title">Certifications</div>
-          {certifications.map((cert, i) => (
-            <div key={i} className="tpl-classic-cert">
-              <span className="tpl-classic-cert-name">{cert.name}</span>
-              <span className="tpl-classic-cert-detail"> — {cert.issuer}{cert.date ? `, ${cert.date}` : ''}</span>
-            </div>
-          ))}
-        </div>
-      )}
+
     </div>
   );
 };

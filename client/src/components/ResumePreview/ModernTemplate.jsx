@@ -63,18 +63,7 @@ const ModernTemplate = ({ resume }) => {
           </div>
         )}
 
-        {/* Certifications */}
-        {certifications.length > 0 && (
-          <div>
-            <div className="tpl-modern-section-title">Certifications</div>
-            {certifications.map((cert, i) => (
-              <div key={i} className="tpl-modern-cert">
-                <div className="tpl-modern-cert-name">{cert.name}</div>
-                <div className="tpl-modern-cert-detail">{cert.issuer}{cert.date ? ` · ${cert.date}` : ''}</div>
-              </div>
-            ))}
-          </div>
-        )}
+
       </div>
 
       {/* Main Content */}

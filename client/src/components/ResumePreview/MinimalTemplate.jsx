@@ -95,19 +95,7 @@ const MinimalTemplate = ({ resume }) => {
         </div>
       )}
 
-      {/* Certifications */}
-      {certifications.length > 0 && (
-        <div className="tpl-minimal-section">
-          <div className="tpl-minimal-section-title">Certifications</div>
-          {certifications.map((cert, i) => (
-            <div key={i} className="tpl-minimal-cert">
-              <span className="tpl-minimal-cert-name">{cert.name}</span>
-              {cert.issuer && <span className="tpl-minimal-cert-detail"> — {cert.issuer}</span>}
-              {cert.date && <span className="tpl-minimal-cert-detail"> · {cert.date}</span>}
-            </div>
-          ))}
-        </div>
-      )}
+
     </div>
   );
 };
