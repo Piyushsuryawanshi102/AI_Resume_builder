@@ -25,19 +25,21 @@ const Navbar = () => {
       <div className="navbar-container">
         <Link to="/" className="navbar-logo" id="nav-logo">
           <div className="navbar-logo-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-              <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#grad1)"/>
-              <path d="M2 17L12 22L22 17" stroke="url(#grad2)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-              <path d="M2 12L12 17L22 12" stroke="url(#grad3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="url(#orange-grad)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="3" stroke="url(#orange-grad)" strokeWidth="1.5" />
+              <path d="M6 8h4l2 2v4" />
+              <circle cx="12" cy="14" r="1.5" fill="#f97316" stroke="none" />
+              <path d="M18 16h-4l-2-2V8" />
+              <circle cx="12" cy="8" r="1.5" fill="#ea580c" stroke="none" />
+              <path d="M2 14h4l2-2" />
+              <circle cx="8" cy="12" r="1.5" fill="#f97316" stroke="none" />
+              <path d="M22 10h-4l-2 2" />
+              <circle cx="16" cy="12" r="1.5" fill="#ea580c" stroke="none" />
               <defs>
-                <linearGradient id="grad1" x1="2" y1="2" x2="22" y2="12">
-                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
-                </linearGradient>
-                <linearGradient id="grad2" x1="2" y1="17" x2="22" y2="22">
-                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
-                </linearGradient>
-                <linearGradient id="grad3" x1="2" y1="12" x2="22" y2="17">
-                  <stop stopColor="#6366f1"/><stop offset="1" stopColor="#a855f7"/>
+                <linearGradient id="orange-grad" x1="0" y1="0" x2="24" y2="24">
+                  <stop stopColor="#fbbf24" />
+                  <stop offset="0.5" stopColor="#f97316" />
+                  <stop offset="1" stopColor="#ea580c" />
                 </linearGradient>
               </defs>
             </svg>
